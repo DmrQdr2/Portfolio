@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dameer Qadir — IT &amp; Software</title>
+  <meta name="description" content="Dameer Qadir — IT systems and software portfolio. Network administration, databases, and practical programming projects.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-logo" href="#top">Dameer Qadir</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-right" id="navLinks">
+        <ul class="nav-links">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Based in Greater London, UK</p>
+          <h1 class="hero-title">I build the systems underneath<span class="cursor" aria-hidden="true">_</span></h1>
+          <p class="hero-sub">I'm an IT student who administers real infrastructure by day and writes software by night: network switches and firewalls on one side, Python and SQL on the other. I like problems where the fix has to actually hold up, not just look right in a demo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/dameerqadir" target="_blank" rel="noopener">LinkedIn &amp; contact</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Quick facts">
+          <dl>
+            <div><dt>Studying</dt><dd>BTEC L3 Extended Diploma in IT — predicted D*D*D</dd></div>
+            <div><dt>Also studying</dt><dd>A-Level Mathematics, independent candidate</dd></div>
+            <div><dt>Working on</dt><dd>College network infrastructure &amp; student databases</dd></div>
+            <div><dt>Stack</dt><dd>Python · SQL · JavaScript · Bash</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Experience &amp; education</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-date">Sept 2025 — Present</div>
+            <div class="timeline-body">
+              <h3>IT Systems Administrator <span class="role-tag">Part-time</span></h3>
+              <p class="timeline-org">West London Professional College</p>
+              <ul>
+                <li>Administer and test a live student-management database, fixing data-integrity issues before they reach staff or students.</li>
+                <li>Configure network switches, firewalls, and workstation security across college machines to meet exam-board compliance standards.</li>
+                <li>Prepare and lock down IT infrastructure for online exams, aiming for zero downtime during assessment windows.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">Ongoing</div>
+            <div class="timeline-body">
+              <h3>Tournament Umpire &amp; Operations</h3>
+              <p class="timeline-org">Regional Taekwon-Do Tournaments</p>
+              <ul>
+                <li>Run live match point tracking and scoring under time pressure, with no room to redo a call.</li>
+                <li>Manage fighter schedules and bracket progression across multiple elimination rounds on event day.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">2025 — 2027</div>
+            <div class="timeline-body">
+              <h3>BTEC Level 3 Extended Diploma in IT</h3>
+              <p class="timeline-org">Langley College · Predicted D*D*D</p>
+              <ul>
+                <li>Coursework spans website development, databases, project management, and social media for business.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">Independent study</div>
+            <div class="timeline-body">
+              <h3>A-Level Mathematics</h3>
+              <p class="timeline-org">Private candidate</p>
+              <ul>
+                <li>Studying the full syllabus independently, outside of any classroom structure or teacher support.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured projects</h2>
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>Windsor-Forest Systems &amp; Web</h3>
+              <p class="project-problem">A five-page recruitment website for a fictional dev agency, built to a client brief: clear navigation, an online application form, and a layout that scales from mobile to desktop.</p>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li><li>jQuery</li>
+            </ul>
+            <p class="project-takeaway">Built one shared header, nav, and footer across every page, with active-link highlighting and a carousel on the homepage. The application form does client-side validation on required fields and a 5MB file-size cap before it ever reaches a server.</p>
+            <div class="project-links">
+              <a href="https://github.com/DmrQdr2/WebsiteU6A2" target="_blank" rel="noopener">GitHub repo →</a>
+              <a href="https://dmrqdr2.github.io/WebsiteU6A2/" target="_blank" rel="noopener">Live demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>Mibiyasa</h3>
+              <p class="project-problem">A multi-page website built for a friend's group for a school project: a fictional finance and economics training provider, with course listings, a login flow, and an application form.</p>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>jQuery</li>
+            </ul>
+            <p class="project-takeaway">Built to someone else's brief rather than my own: matching their brand colours and content structure across pages (home, courses, application, contact, privacy policy) while keeping one shared header, nav, and footer.</p>
+            <div class="project-links">
+              <a href="https://github.com/DmrQdr2/mibiyusa" target="_blank" rel="noopener">GitHub repo →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>Student Management Database</h3>
+              <p class="project-problem">The college needed a reliable way to track student records, assignment deadlines, and financial records in one place, built and maintained by the IT team rather than bought off the shelf.</p>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>MySQL</li><li>SQL</li><li>Relational Design</li>
+            </ul>
+            <p class="project-takeaway">Worked with two colleagues to design the schema from scratch using normalisation principles, then built data validation and error testing into the system before it went live for staff use.</p>
+            <div class="project-links">
+              <span class="project-private">Private system — institutional data, no public repo</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>Cosmic Particle Typist</h3>
+              <p class="project-problem">A full-screen typing toy built for Unit 4 (Programming): every keystroke spawns a glowing letter and a particle burst, with a combo counter that escalates through colour tiers the faster you type.</p>
+            </div>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Python</li><li>Tkinter</li>
+            </ul>
+            <p class="project-takeaway">The real problem was performance, not graphics: capping active letters and particles, recycling old ones instead of letting lists grow unbounded, and redrawing the canvas on a fixed timer so a long typing streak doesn't slow the game down.</p>
+            <div class="project-links">
+              <a href="https://github.com/DmrQdr2/LetterGameU4A2" target="_blank" rel="noopener">GitHub repo →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>Esports Voting Platform — Project Plan</h3>
+              <p class="project-problem">A full project-management case study: planning a real-time voting and leaderboard platform for a live gaming tournament, built to manage 500,000+ concurrent votes per minute without losing data.</p>
+            </div>
+            <ul class="tag-list" aria-label="Methods used">
+              <li>Agile</li><li>PRINCE2</li><li>Risk Management</li>
+            </ul>
+            <p class="project-takeaway">Ran Agile sprints for delivery with PRINCE2-style sign-off for governance. Front-loading the highest-risk component first caught a WebSocket stability issue early, and switching to server-sent events fixed it with two days of slip instead of a late-stage failure.</p>
+            <div class="project-links">
+              <span class="project-private">Documentation project — no code repo</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Technical skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Systems &amp; networking</h3>
+            <ul class="tag-list">
+              <li>Network Switches</li><li>Firewalls</li><li>System Administration</li><li>MySQL</li><li>MS Access</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; analysis</h3>
+            <ul class="tag-list">
+              <li>R</li><li>Power BI</li><li>Tableau</li><li>ggplot2</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; workflow</h3>
+            <ul class="tag-list">
+              <li>Git</li><li>GitHub</li><li>Visual Studio</li><li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="section-title footer-title">Get in touch</h2>
+        <p class="footer-text">Open to apprenticeships and internships in IT, data, and software. The fastest way to reach me is email.</p>
+      </div>
+      <div class="footer-actions">
+        <button class="btn btn-primary" id="copyEmail" data-email="dameerqadir2@gmail.com">
+          <span id="copyEmailLabel">dameerqadir2@gmail.com</span>
+        </button>
+        <div class="footer-links">
+          <a href="https://github.com/DmrQdr2" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/dameerqadir" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">Built with HTML, CSS, and vanilla JavaScript. No frameworks, no build step.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
