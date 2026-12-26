@@ -1,45 +1,27 @@
-# Portfolio
+# Dameer Qadir Portfolio
 
-My personal IT and software portfolio, built to show real coursework and projects to apprenticeship and internship employers, not a template.
+A static, single-page project portfolio covering software, data, computer vision, and IT systems work.
 
 **Live site:** https://dmrqdr2.github.io/Portfolio/
 
-## What it is
-
-A single-page site covering experience, education, featured projects, and technical skills, with a contact section at the bottom. Dark mode by default, with a light mode toggle that remembers your choice.
-
-## Built with
+## Technology
 
 - Semantic HTML5
-- Modern CSS: custom properties for theming, Grid and Flexbox for layout, no preprocessor
-- Vanilla JavaScript: no frameworks, no build tools, nothing to install
-
-This was a deliberate choice. The site is meant to be hosted directly on GitHub Pages with zero build step, and to load fast with nothing to compile or bundle.
+- Embedded CSS with custom properties and responsive layouts
+- Framework-free JavaScript
+- Local images and MP4 media
+- No build step or package manager
 
 ## Structure
 
-```
-index.html    – all page content and markup
-styles.css    – design tokens (colours, type, spacing) and every component style
-script.js     – theme toggle, mobile nav, copy-email button
-```
+- `index.html` contains the page content, styles, and scripts.
+- Project posters and evidence images are stored at the repository root.
+- Demo videos are stored at the repository root.
 
-## Features
+## Running locally
 
-- Light/dark theme toggle, stored in `localStorage` so it persists between visits
-- Mobile nav that collapses into a hamburger menu under 680px
-- A one-click "copy email" button on the contact section, with a clipboard fallback to a `mailto:` link for older browsers
-- Fully keyboard accessible, with visible focus states and a skip-to-content link
-
-## Running it locally
-
-No build step needed. Clone the repo and open `index.html` directly, or serve the folder with any static file server:
-
-```
-git clone https://github.com/DmrQdr2/Portfolio.git
-cd Portfolio
+```powershell
+python -m http.server 4173
 ```
 
-## Updating it
-
-Each project card links to its own repo where possible. When I finish something new, it goes into the `project-grid` in `index.html` alongside the others, with a short description of the problem, the tech used, and what I actually learned building it rather than a generic summary.
+Then open `http://localhost:4173/`.
