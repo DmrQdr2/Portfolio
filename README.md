@@ -15,6 +15,7 @@ A static, single-page project portfolio covering software, data, computer vision
 ## Structure
 
 - `index.html` contains the page content, styles, and scripts.
+- `Dameer_Qadir_Master_CV.docx` is the downloadable master CV.
 - Project posters and evidence images are stored at the repository root.
 - Demo videos are stored at the repository root.
 
