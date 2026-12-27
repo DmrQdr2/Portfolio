@@ -1504,6 +1504,14 @@
         margin-top: 0.35rem;
       }
 
+      .cv-body strong {
+        color: var(--text);
+      }
+
+      .cv-body a {
+        color: var(--accent);
+      }
+
       .cv-contact {
         font-family: var(--font-mono);
         font-size: 0.82rem;
@@ -3388,7 +3396,12 @@
           <button class="cv-close" type="button" aria-label="Close CV">✕</button>
         </header>
         <div class="cv-body">
-          <p class="cv-contact">London · 07438 481113 · dameerqadir2@gmail.com · LinkedIn</p>
+          <p class="cv-contact">
+            London · 07438 481113 ·
+            <a href="mailto:dameerqadir2@gmail.com">dameerqadir2@gmail.com</a>
+            ·
+            <a href="https://www.linkedin.com/in/dameerqadir" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
 
           <h3>Personal Profile</h3>
           <p>
@@ -3398,24 +3411,48 @@
             coursework, personal projects, and a live college IT support role,
             including building a student management database from scratch.
             Comfortable with AI-assisted development tools, computer vision,
-            requirements gathering, testing, and documentation.
+            requirements gathering, testing, and documentation. Brings strong
+            problem-solving skills, attention to detail, and reliable communication,
+            backed by long-term commitment through academic study, caring
+            responsibilities, and ITF Taekwon-Do.
           </p>
 
           <h3>Skills and Competencies</h3>
-          <p>
-            Python, R, SQL, HTML, CSS, JavaScript, Power BI, Tableau, IBM Watson,
-            OpenCV, NumPy, YOLOv8-Pose, CVAT annotation, AWS and Google Cloud
-            coursework exposure, MS Access, Excel, Visio, PowerPoint, GitHub,
-            database administration, firewall configuration, access control,
-            workstation security, and SOC fundamentals.
-          </p>
+          <div class="cv-role">
+            <strong>Programming &amp; data</strong>
+            <span>Python, R, SQL, HTML, CSS, JavaScript</span>
+          </div>
+          <div class="cv-role">
+            <strong>Analysis &amp; visualisation</strong>
+            <span>Power BI, Tableau, IBM Watson</span>
+          </div>
+          <div class="cv-role">
+            <strong>AI, automation &amp; computer vision</strong>
+            <span>Visual Studio AI code completion, Replit AI, prompt-based development workflows, OpenCV, NumPy, YOLOv8-Pose, CVAT annotation</span>
+          </div>
+          <div class="cv-role">
+            <strong>Cloud &amp; infrastructure</strong>
+            <span>AWS, Google Cloud, database administration, system configuration</span>
+          </div>
+          <div class="cv-role">
+            <strong>Security</strong>
+            <span>Network firewall configuration, access control management, workstation security, SOC fundamentals</span>
+          </div>
+          <div class="cv-role">
+            <strong>Business &amp; documentation</strong>
+            <span>MS Access, MS Visio, MS PowerPoint, MS Excel, GitHub</span>
+          </div>
+          <div class="cv-role">
+            <strong>Professional strengths</strong>
+            <span>Teamwork, leadership, time management, attention to detail, critical thinking, technical capability, work ethic, discipline, and a positive approach</span>
+          </div>
 
           <h3>Education</h3>
           <div class="cv-role">
             <strong>Langley College — BTEC Level 3 Extended Diploma in IT</strong>
             <span>Sep 2025 – Jun 2027 · Predicted D*D*D</span>
           </div>
-          <p>A-Level Mathematics — private candidate, in progress.</p>
+          <p>A-Level Mathematics — private candidate, in progress</p>
           <div class="cv-role">
             <strong>Park Academy West London — GCSEs</strong>
             <span>Sep 2020 – Jun 2025</span>
@@ -3426,12 +3463,12 @@
             Computer Science 6; BTEC Enterprise L2P.
           </p>
 
-          <h3>Professional Certifications</h3>
+          <h3>Professional Certifications and Technical Training</h3>
           <ul>
             <li>Google Data Analytics Professional Certificate — 2025</li>
             <li>Certificate in Introduction to Data Science, NCC Education — 2026</li>
             <li>IBM SkillsBuild: Data Fundamentals — 2026</li>
-            <li>ThinkCloudly Security Operations Center Bootcamp — certificate of participation, 2026</li>
+            <li>ThinkCloudly: Security Operations Center Bootcamp — certificate of participation — 2026</li>
           </ul>
 
           <h3>Work Experience</h3>
@@ -3440,10 +3477,12 @@
             <span>Sep 2025 – Present</span>
           </div>
           <ul>
-            <li>Administer and maintain the student management system, including integrity testing, record updates, and access permissions.</li>
-            <li>Helped build a student management database from scratch with relational design, data validation, and error testing.</li>
-            <li>Configure workstation security and network firewalls; prepare and test IT infrastructure for online examinations.</li>
-            <li>Provide software, system, and network troubleshooting; built and programmed an Arduino robot car.</li>
+            <li>Administer and maintain the student management system (LMS), including error testing of the database to ensure data integrity, updating student records, and managing access permissions.</li>
+            <li>Worked alongside two experienced colleagues to build a student management database from scratch, applying relational design, data validation, and error testing to a live system relied on by staff and students.</li>
+            <li>Configure workstation security and network firewalls across college machines to maintain a secure environment compliant with examination standards.</li>
+            <li>Prepare and test IT infrastructure for online examinations, ensuring system stability, proper lockdown protocols, and zero downtime during assessment windows.</li>
+            <li>Provide day-to-day technical troubleshooting for software, system configurations, and network connectivity to support continuous staff and student operations.</li>
+            <li>Built and programmed an Arduino robot car, writing instructions to control its driving behaviour.</li>
           </ul>
 
           <div class="cv-role">
@@ -3451,8 +3490,10 @@
             <span>Oct 2026</span>
           </div>
           <ul>
-            <li>Carried out Level 1 to Level 3a system checks and resets across Boeing and Airbus aircraft.</li>
-            <li>Diagnosed faults by isolating screen modules and traced intermittent faults across wiring and multiple seat screens.</li>
+            <li>Carried out Level 1 to Level 3a system checks and resets on in-flight entertainment and satellite systems across Boeing and Airbus aircraft, and replaced components as part of routine maintenance.</li>
+            <li>Diagnosed a faulty USB port on a seat screen by isolating the module, confirming the fault lay in the screen unit rather than the port itself.</li>
+            <li>Worked alongside B1 and B2 engineers to trace an intermittent fault across multiple seat screens, helping test wiring under the seats and identifying abnormal resistance and stray voltage indicating damaged wiring.</li>
+            <li>Sat in on a technical meeting and explained the previous day's diagnostic findings to help the team decide on a fix, and observed cockpit systems and aircraft safety checks with engineers.</li>
           </ul>
 
           <div class="cv-role">
@@ -3460,42 +3501,56 @@
             <span>Jul 2025 – Aug 2025</span>
           </div>
           <ul>
-            <li>Taught Scratch, Python, and block-based programming, and supported debugging of BBC micro:bit projects.</li>
-            <li>Used an Arduino robot car to demonstrate hardware-software interaction.</li>
+            <li>Delivered hands-on coding instruction in Scratch, Python, and block-based programming, teaching core logic such as loops, variables, and conditionals.</li>
+            <li>Programmed and deployed software on BBC micro:bit hardware, guiding students to utilise on-board sensors, LED displays, and inputs for interactive projects.</li>
+            <li>Assisted lead tutors with live technical support, debugging student code in real time and breaking down complex technical concepts into accessible steps.</li>
+            <li>Mentored students through end-to-end coding challenges, fostering computational thinking, practical debugging skills, and creative problem-solving.</li>
+            <li>Used the Arduino robot car I built to demonstrate to students how hardware and software interact.</li>
           </ul>
 
           <div class="cv-role">
             <strong>Accounting Work Experience — Ashton &amp; Co</strong>
             <span>Jul 2024</span>
           </div>
-          <p>Completed financial data input, spreadsheet reconciliation, and cross-referencing work while observing auditing and reporting workflows.</p>
+          <ul>
+            <li>Completed a structured one-week work-experience placement in an accountancy environment.</li>
+            <li>Assisted accounting staff with financial data input, spreadsheet reconciliation, and cross-referencing transactional logs in Excel while maintaining numerical accuracy to strict professional standards.</li>
+            <li>Observed day-to-day corporate auditing processes and financial-reporting workflows.</li>
+            <li>Communicated effectively with senior staff in a fast-paced professional setting.</li>
+          </ul>
 
           <div class="cv-role">
             <strong>Tournament Umpire — Regional Taekwon-Do Tournaments</strong>
             <span>Ongoing</span>
           </div>
-
-          <h3>Selected Projects</h3>
           <ul>
-            <li>AI-Powered Taekwondo Sparring Analysis System — Python, OpenCV, YOLOv8-Pose, tracking, and CVAT annotation.</li>
-            <li>Local AI Systems &amp; File-Automation Agent — privacy-first local AI, Ollama, MCP tools, and Tailscale.</li>
-            <li>Local AI Coding Agent Proxy &amp; Multi-Provider Routing — VS Code routing and provider reliability evaluation.</li>
-            <li>Moto E3 System Monitor &amp; Macro-Pad — Flask, psutil, pyautogui, HTML/CSS, and ES5 JavaScript.</li>
-            <li>DIY Driveway Security Camera &amp; NVR Dashboard — local Android camera and static HTML/CSS/JavaScript dashboard.</li>
-            <li>Arduino Robot Car — hardware control and educational demonstration.</li>
-            <li>Cosmic Particle Typist — Python and Tkinter typing game with animation and particle effects.</li>
-            <li>Kat Kombat — in-development Scratch fighting game with direction-aware attacks and hit detection.</li>
-            <li>Windsor-Forest Systems &amp; Web — five-page recruitment website to a client brief.</li>
-            <li>Mibiyasa — multi-page website for a fictional finance and economics training provider.</li>
-            <li>Social Media for Business — BTEC Unit 3 strategy and measurable campaign review.</li>
+            <li>Officiate point scoring and bracket progression across elimination rounds at regional events, making real-time calls with no opportunity to redo them.</li>
+          </ul>
+
+          <h3>Projects</h3>
+          <ul>
+            <li><strong>AI-Powered Taekwondo Sparring Analysis System (ongoing):</strong> Building a Python and OpenCV computer vision application to analyse sparring footage, using YOLOv8-Pose for body detection and multi-object tracking to distinguish two fighters. Annotating video data in CVAT to train a strike recognition model.</li>
+            <li><strong>Local AI Systems &amp; File-Automation Agent:</strong> A privacy-first AI assistant running entirely on local consumer hardware via Ollama and custom MCP tools, for system auditing and scoped file automation, with private remote access over a Tailscale mesh and no cloud APIs.</li>
+            <li><strong>Local AI Coding Agent Proxy &amp; Multi-Provider Routing:</strong> Configured a local proxy in VS Code to route an IDE coding agent across multiple free-tier inference APIs, evaluating tool-calling reliability, token-rate limits, and security trade-offs between providers.</li>
+            <li><strong>Moto E3 PC System Monitor &amp; Macro-Pad Dashboard:</strong> Repurposed an old Android phone into an always-on touchscreen system monitor and macro pad for my PC, with a Python Flask backend (psutil, pyautogui) and a legacy-compatible HTML/CSS/ES5 JavaScript frontend, with PIN-gated controls for process management and power actions.</li>
+            <li><strong>DIY Driveway Security Camera &amp; NVR Dashboard:</strong> Converted a spare Android phone into a local, cloud-free driveway camera with a static IP, paired with a custom dark-mode HTML/CSS/JavaScript dashboard for live viewing, snapshots, and remote camera controls.</li>
+            <li><strong>Arduino Robot Car:</strong> Programmed a robot car at work and demonstrated it to students at Robotica Kids to explain how hardware and software interact.</li>
+            <li><strong>Cosmic Particle Typist:</strong> A children's typing game built in Python with Tkinter, featuring an animated starfield, particle effects, a combo streak system, and random fonts, developed using AI-assisted development tools (Visual Studio AI, Replit) with feature testing and a written project report.</li>
+            <li><strong>Kat Kombat (in development):</strong> A side-view two-character fighting game built in Scratch. Direction-aware punch animations, a full walking state machine, and distance-based hit detection are working; enemy behaviour is still to be built.</li>
+            <li><strong>Windsor-Forest Systems &amp; Web:</strong> A five-page recruitment website built to a client brief, including a homepage carousel, trainee profiles, a job specifications page, a courses page, and an application form with client-side validation.</li>
+            <li><strong>Mibiyasa:</strong> A multi-page website built as a favour for a friend at a different school, for their own group project: a fictional finance and economics training provider, built to their content and brand rather than my own brief.</li>
+            <li><strong>Social Media for Business (BTEC Unit 3 coursework):</strong> A social media strategy, platform selection, and mock content for a fictional PC-building company, reviewed and optimised against measurable success criteria.</li>
           </ul>
 
           <h3>Additional Information</h3>
           <p>
-            Recognised Young Adult Carer; ITF Taekwon-Do 2nd Degree Black Belt with
-            over a decade of continuous commitment. Interests include repurposing
-            old hardware, self-hosted and local AI tools, computer vision, and game
-            development.
+            <strong>Recognition &amp; discipline:</strong> Recognised Young Adult Carer;
+            ITF Taekwon-Do (2nd Degree Black Belt), over a decade of continuous
+            commitment, athletic discipline, and leadership.
+          </p>
+          <p>
+            <strong>Interests:</strong> Repurposing old hardware into working tools,
+            self-hosted and local AI tooling, computer vision, and game development.
           </p>
         </div>
       </article>
