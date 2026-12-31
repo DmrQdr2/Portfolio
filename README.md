@@ -25,15 +25,16 @@ tools, implementation, and limitations.
 The portfolio is a static, single-page website built with HTML, CSS, and
 vanilla JavaScript. It has no framework, package manager, or build step. The
 saved color theme is applied before the page loads, and the rest of the site
-scripts run at the end of the document.
+scripts run at the end of the document. Project media is grouped under `assets/`.
 
 ## Repository contents
 
 - `index.html` contains the page structure and content.
-- `styles.css` contains the site styles and responsive layouts.
-- `theme.js` applies the saved color theme before the page is displayed.
-- `script.js` handles the site's interactive features.
-- Image and video files in the repository root provide project media.
+- `css/styles.css` contains the site styles and responsive layouts.
+- `js/theme.js` applies the saved color theme before the page is displayed.
+- `js/script.js` handles the site's interactive features.
+- `assets/images/` contains project thumbnails and evidence.
+- `assets/videos/` contains project demo videos.
 - `README.md` describes the portfolio and links to selected case studies.
 
 This repository contains the portfolio website, not the source code for every
