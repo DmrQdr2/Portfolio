@@ -1,27 +1,37 @@
-# Dameer Qadir Portfolio
+# Dameer Qadir | Portfolio
 
-A static, single-page project portfolio covering software, data, computer vision, and IT systems work.
+This repository contains the source for my personal portfolio website. It
+brings together selected projects, technical skills, education, and IT
+experience.
 
-**Live site:** https://dmrqdr2.github.io/Portfolio/
+**View the live portfolio:** [dmrqdr2.github.io/Portfolio](https://dmrqdr2.github.io/Portfolio/)
 
-## Technology
+## Featured projects
 
-- Semantic HTML5
-- Embedded CSS with custom properties and responsive layouts
-- Framework-free JavaScript
-- Local images and MP4 media
-- No build step or package manager
+- [Taekwon-Do Sparring Analysis](https://dmrqdr2.github.io/Portfolio/#case-taekwondo): a computer vision project exploring fighter tracking and strike analysis from sparring footage.
+- [Local AI Systems and File Automation Agent](https://dmrqdr2.github.io/Portfolio/#case-local-ai): a local assistant with custom tools for system checks and scoped file tasks.
+- [Student Management Database](https://dmrqdr2.github.io/Portfolio/#case-student-db): a MySQL database built with colleagues for student records and college workflows.
+- [Windsor-Forest Systems and Web](https://dmrqdr2.github.io/Portfolio/#case-windsor-forest): a recruitment website created to meet a coursework brief.
+- [Cosmic Particle Typist](https://dmrqdr2.github.io/Portfolio/#case-typist): a Python typing game with particle effects and a combo system.
+- [PC Monitor and Macro Pad](https://dmrqdr2.github.io/Portfolio/#case-moto-monitor): an old Android phone repurposed as a dashboard for a Windows PC.
+- [Driveway Camera and NVR Dashboard](https://dmrqdr2.github.io/Portfolio/#case-driveway-nvr): a local camera feed and viewer using spare hardware.
 
-## Structure
+The site also includes other personal and coursework projects, certifications,
+and professional experience. The case studies explain each project's goals,
+tools, implementation, and limitations.
 
-- `index.html` contains the page content, styles, and scripts.
-- Project posters and evidence images are stored at the repository root.
-- Demo videos are stored at the repository root.
+## About the site
 
-## Running locally
+The portfolio is a static, single-page website built with HTML, CSS, and
+JavaScript. There is no framework, package manager, or build step. Project
+images and demo videos are stored alongside the page in this repository.
 
-```powershell
-python -m http.server 4173
-```
+## Repository contents
 
-Then open `http://localhost:4173/`.
+- `index.html` contains the page, styles, and scripts.
+- Image and video files in the repository root provide project media.
+- `README.md` describes the portfolio and links to selected case studies.
+
+This repository contains the portfolio website, not the source code for every
+project it describes. Some examples are private workplace systems or local
+projects that are not published as separate repositories.
