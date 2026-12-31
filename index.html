@@ -9,23 +9,23 @@
       content="Dameer Qadir — project-based portfolio covering data, software, and systems work: case studies, architecture, and what was actually built."
     />
     <meta name="theme-color" content="#0b0d10" />
-    <link rel="canonical" href="https://dmrqdr2.github.io/" />
+    <link rel="canonical" href="https://dmrqdr2.github.io/Portfolio/" />
     <meta property="og:title" content="Dameer Qadir — Project Portfolio" />
     <meta
       property="og:description"
       content="Project-based portfolio covering data, software, and systems work: case studies, architecture, and what was actually built."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://dmrqdr2.github.io/" />
+    <meta property="og:url" content="https://dmrqdr2.github.io/Portfolio/" />
     <meta property="og:site_name" content="Dameer Qadir Portfolio" />
-    <meta property="og:image" content="https://dmrqdr2.github.io/sparring-evidence.png" />
+    <meta property="og:image" content="https://dmrqdr2.github.io/Portfolio/sparring-evidence.jpg" />
     <meta
       property="og:image:alt"
       content="Computer vision detection evidence from the Dameer Qadir project portfolio"
     />
     <meta property="og:locale" content="en_GB" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://dmrqdr2.github.io/sparring-evidence.png" />
+    <meta name="twitter:image" content="https://dmrqdr2.github.io/Portfolio/sparring-evidence.jpg" />
     <meta name="twitter:title" content="Dameer Qadir — Project Portfolio" />
     <meta
       name="twitter:description"
@@ -42,6 +42,16 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t === "light" || t === "dark") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
     <style>
       :root {
         --font-ui:
@@ -211,10 +221,6 @@
         max-width: var(--max-width);
         margin: 0 auto;
         padding: 0 var(--s3);
-      }
-
-      .mono {
-        font-family: var(--font-mono);
       }
 
       /* header */
@@ -551,22 +557,6 @@
         );
       }
 
-      .project-tile[href="#case-taekwondo"] {
-        order: 1;
-      }
-
-      .project-tile[href="#case-local-ai"] {
-        order: 2;
-      }
-
-      .project-tile[href="#case-student-db"] {
-        order: 3;
-      }
-
-      .project-tile {
-        order: 10;
-      }
-
       .featured-label {
         font-family: var(--font-mono);
         font-size: 0.65rem;
@@ -610,41 +600,8 @@
         display: block;
       }
 
-      .preview-mono {
-        display: grid;
-        place-items: center;
-        font-family: var(--font-mono);
-        color: var(--accent);
-        font-size: 1.12rem;
-        font-weight: 700;
-        letter-spacing: 0.04em;
-      }
-
-      .preview-mono::before,
-      .preview-mono::after {
-        content: "";
-        position: absolute;
-        width: 44%;
-        height: 1px;
-        background: linear-gradient(
-          90deg,
-          transparent,
-          var(--accent2),
-          transparent
-        );
-      }
-
-      .preview-mono::before {
-        transform: rotate(35deg);
-      }
-
-      .preview-mono::after {
-        transform: rotate(-35deg);
-      }
-
       .project-index .project-group {
         grid-column: 1 / -1;
-        order: 4;
         margin: var(--s2) 0 -0.4rem;
         padding-top: var(--s2);
         border-top: 1px solid var(--border);
@@ -906,7 +863,7 @@
         padding-bottom: 0;
       }
 
-      .edu-item h4 {
+      .edu-item h3 {
         font-size: 1rem;
         margin-bottom: 0.2rem;
       }
@@ -1079,10 +1036,6 @@
           display: flex;
         }
 
-        .project-preview {
-          height: 176px;
-        }
-
         .nav-right {
           position: absolute;
           top: 100%;
@@ -1106,8 +1059,7 @@
           gap: var(--s2);
         }
 
-        .timeline-item,
-        .case-head {
+        .timeline-item {
           grid-template-columns: 1fr;
         }
       }
@@ -1498,6 +1450,7 @@
       .cv-body ul {
         margin: var(--s1) 0 0;
         padding-left: 1.25rem;
+        list-style: disc;
       }
 
       .cv-body li + li {
@@ -1576,6 +1529,10 @@
       /* theme icon spin */
       .theme-toggle .icon {
         transition: transform 0.4s ease;
+      }
+
+      body.modal-open {
+        overflow: hidden;
       }
 
       /* reduced motion */
@@ -1848,7 +1805,8 @@
               <ul class="skill-tags">
                 <li>OpenCV</li>
                 <li>NumPy</li>
-                <li>YOLOv8</li>
+                <li>YOLO11</li>
+                <li>YOLOv8 Pose</li>
                 <li>CVAT</li>
               </ul>
               <p class="skill-context">
@@ -1871,7 +1829,7 @@
               <span class="featured-label">Featured</span>
               <span class="status status-dev">In development</span>
               <div class="project-preview">
-                <img src="sparring-evidence.png" alt="" width="1018" height="768" loading="lazy" decoding="async" />
+                <img src="sparring-evidence.jpg" alt="" width="1018" height="768" loading="lazy" decoding="async" />
               </div>
               <h3>Taekwondo Sparring Analysis</h3>
               <p>
@@ -1879,6 +1837,33 @@
                 fighter tracking, strike detection, and performance dashboards.
                 Progress: 97.3% precision and 98.2% recall on the initial
                 fighter detector.
+              </p>
+              <span class="tile-more">View case study</span>
+            </a>
+            <a class="project-tile featured" href="#case-local-ai">
+              <span class="featured-label">Featured</span>
+              <span class="status status-done">Personal</span>
+              <div class="project-preview">
+                <img src="local-ai-thumbnail.jpg?v=2" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <h3>Local AI Systems &amp; File-Automation Agent</h3>
+              <p>
+                A fully local AI assistant on consumer hardware, with custom MCP
+                tools for system auditing and scoped file automation. Built
+                without cloud APIs or external model calls.
+              </p>
+              <span class="tile-more">View case study</span>
+            </a>
+            <a class="project-tile featured" href="#case-student-db">
+              <span class="featured-label">Featured</span>
+              <span class="status status-done">Workplace</span>
+              <div class="project-preview">
+                <img src="student-database-thumbnail.jpg?v=2" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+              </div>
+              <h3>Student Management Database</h3>
+              <p>
+                A relational MySQL system built with two colleagues to track
+                student records, assignments, and finances.
               </p>
               <span class="tile-more">View case study</span>
             </a>
@@ -1890,27 +1875,14 @@
               <span class="status status-done">Coursework</span>
               <h3>Windsor-Forest Systems &amp; Web</h3>
               <p>
-                A five-page recruitment website built to a client brief, with a
+                A six-page recruitment website built to a client brief, with a
                 validated application form and responsive layout.
-              </p>
-              <span class="tile-more">View case study</span>
-            </a>
-            <a class="project-tile featured" href="#case-student-db">
-              <span class="featured-label">Featured</span>
-              <span class="status status-done">Workplace</span>
-              <div class="project-preview">
-                <img src="student-database-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
-              </div>
-              <h3>Student Management Database</h3>
-              <p>
-                A relational MySQL system built with two colleagues to track
-                student records, assignments, and finances.
               </p>
               <span class="tile-more">View case study</span>
             </a>
             <a class="project-tile" href="#case-typist">
               <div class="project-preview">
-                <img src="cosmic-poster.jpg" alt="" width="1280" height="719" loading="lazy" decoding="async" />
+                <img src="cosmic-poster.jpg?v=2" alt="" width="1280" height="720" loading="lazy" decoding="async" />
               </div>
               <span class="status status-done">Personal</span>
               <h3>Cosmic Particle Typist</h3>
@@ -1934,12 +1906,12 @@
               </p>
               <span class="tile-more">View case study</span>
             </a>
-            <a class="project-tile" href="#case-mibiyasa">
+            <a class="project-tile" href="#case-mibiyusa">
               <div class="project-preview">
-                <img src="mibiyasa-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <img src="mibiyusa-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
               </div>
               <span class="status status-done">Favour, not coursework</span>
-              <h3>Mibiyasa</h3>
+              <h3>Mibiyusa</h3>
               <p>
                 A multi-page website built for a friend at a different school
                 for their group project: a fictional finance and economics
@@ -1947,23 +1919,9 @@
               </p>
               <span class="tile-more">View case study</span>
             </a>
-            <a class="project-tile featured" href="#case-local-ai">
-              <span class="featured-label">Featured</span>
-              <span class="status status-done">Personal</span>
-              <div class="project-preview">
-                <img src="local-ai-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
-              </div>
-              <h3>Local AI Assistant &amp; File-Automation Agent</h3>
-              <p>
-                A fully local AI assistant on consumer hardware, with custom MCP
-                tools for system auditing and scoped file automation. Built
-                without cloud APIs or external model calls.
-              </p>
-              <span class="tile-more">View case study</span>
-            </a>
             <a class="project-tile" href="#case-moto-monitor">
               <div class="project-preview">
-                <img src="moto-e3-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <img src="moto-e3-thumbnail.jpg?v=2" alt="" width="1280" height="720" loading="lazy" decoding="async" />
               </div>
               <span class="status status-done">Personal</span>
               <h3>Moto E3 PC System Monitor &amp; Macro-Pad Dashboard</h3>
@@ -1976,7 +1934,7 @@
             </a>
             <a class="project-tile" href="#case-driveway-nvr">
               <div class="project-preview">
-                <img src="driveway-nvr-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <img src="driveway-nvr-thumbnail.jpg?v=2" alt="" width="1280" height="720" loading="lazy" decoding="async" />
               </div>
               <span class="status status-done">Personal</span>
               <h3>DIY Driveway Security Camera &amp; NVR Dashboard</h3>
@@ -1989,7 +1947,7 @@
             </a>
             <a class="project-tile" href="#case-ai-proxy">
               <div class="project-preview">
-                <img src="ai-proxy-thumbnail.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <img src="ai-proxy-thumbnail.jpg?v=2" alt="" width="1280" height="720" loading="lazy" decoding="async" />
               </div>
               <span class="status status-done">Personal</span>
               <h3>Local AI Coding Agent Proxy &amp; Multi-Provider Routing</h3>
@@ -2171,7 +2129,7 @@
             <p class="case-sub">Evidence</p>
             <div class="evidence-grid">
               <div class="evidence-card">
-                <img src="sparring-evidence.png"
+                <img src="sparring-evidence.jpg"
                   alt="YOLO detection and tracking output on sparring footage"
                   width="1018" height="768" loading="lazy" decoding="async"
                 />
@@ -2218,7 +2176,7 @@
 
             <p class="case-sub">Objectives</p>
             <p>
-              Seven pages: home, developer profiles, job specifications,
+              Six pages: home, developer profiles, job specifications,
               courses, an application form, and a contact page, all sharing one
               consistent layout and navigation.
             </p>
@@ -2250,7 +2208,7 @@
 
             <p class="case-sub">Outcome</p>
             <p>
-              A complete seven-page site tested across Chrome, Edge, and Firefox
+              A complete six-page site tested across Chrome, Edge, and Firefox
               with no functional defects found, submitted as BTEC Unit 6
               coursework evidence (P2 to D3).
             </p>
@@ -2405,21 +2363,23 @@
             </p>
 
             <p class="case-sub">Evidence</p>
-            <div class="evidence-card">
-              <video
-                controls
-                preload="metadata"
-                poster="cosmic-poster.jpg"
-                aria-label="Cosmic Particle Typist gameplay"
-              >
-                <source src="CosmicParticleTypist.mp4" type="video/mp4" />
-                Your browser does not support the video element.
-              </video>
-              <p class="evidence-caption">
-                Recorded gameplay showing full-screen canvas rendering, rapidly
-                generated letters and particles, and the colourful feedback
-                expected during sustained typing
-              </p>
+            <div class="evidence-grid">
+              <div class="evidence-card">
+                <video
+                  controls
+                  preload="metadata"
+                  poster="cosmic-poster.jpg?v=2"
+                  aria-label="Cosmic Particle Typist gameplay"
+                >
+                  <source src="CosmicParticleTypist.mp4" type="video/mp4" />
+                  Your browser does not support the video element.
+                </video>
+                <p class="evidence-caption">
+                  Recorded gameplay showing full-screen canvas rendering, rapidly
+                  generated letters and particles, and the colourful feedback
+                  expected during sustained typing
+                </p>
+              </div>
             </div>
 
             <p class="case-sub">Outcome</p>
@@ -2511,10 +2471,10 @@
             </p>
           </article>
 
-          <!-- Case study: Mibiyasa -->
-          <article class="case-study" id="case-mibiyasa">
+          <!-- Case study: Mibiyusa -->
+          <article class="case-study" id="case-mibiyusa">
             <div class="case-head">
-              <h3>Mibiyasa</h3>
+              <h3>Mibiyusa</h3>
               <span class="status status-done">Favour, not coursework</span>
             </div>
             <ul class="case-tags">
@@ -3112,7 +3072,7 @@
               too broad and the posting schedule as inconsistent, which led to
               narrowing the audience and tightening the schedule. After the
               initial content pass, revisions to captions, visuals, and calls to
-              action showed improved projected engagement across all three
+              action showed improved projected engagement across all
               platforms, with the clearest gains on the posts using stronger,
               more specific calls to action.
             </p>
@@ -3482,7 +3442,6 @@
             <li>Configure workstation security and network firewalls across college machines to maintain a secure environment compliant with examination standards.</li>
             <li>Prepare and test IT infrastructure for online examinations, ensuring system stability, proper lockdown protocols, and zero downtime during assessment windows.</li>
             <li>Provide day-to-day technical troubleshooting for software, system configurations, and network connectivity to support continuous staff and student operations.</li>
-            <li>Built and programmed an Arduino robot car, writing instructions to control its driving behaviour.</li>
           </ul>
 
           <div class="cv-role">
@@ -3505,7 +3464,7 @@
             <li>Programmed and deployed software on BBC micro:bit hardware, guiding students to utilise on-board sensors, LED displays, and inputs for interactive projects.</li>
             <li>Assisted lead tutors with live technical support, debugging student code in real time and breaking down complex technical concepts into accessible steps.</li>
             <li>Mentored students through end-to-end coding challenges, fostering computational thinking, practical debugging skills, and creative problem-solving.</li>
-            <li>Used the Arduino robot car I built to demonstrate to students how hardware and software interact.</li>
+            <li>Built and programmed an Arduino robot car, writing the code that controls its driving, and used it to demonstrate to students how hardware and software interact.</li>
           </ul>
 
           <div class="cv-role">
@@ -3534,11 +3493,11 @@
             <li><strong>Local AI Coding Agent Proxy &amp; Multi-Provider Routing:</strong> Configured a local proxy in VS Code to route an IDE coding agent across multiple free-tier inference APIs, evaluating tool-calling reliability, token-rate limits, and security trade-offs between providers.</li>
             <li><strong>Moto E3 PC System Monitor &amp; Macro-Pad Dashboard:</strong> Repurposed an old Android phone into an always-on touchscreen system monitor and macro pad for my PC, with a Python Flask backend (psutil, pyautogui) and a legacy-compatible HTML/CSS/ES5 JavaScript frontend, with PIN-gated controls for process management and power actions.</li>
             <li><strong>DIY Driveway Security Camera &amp; NVR Dashboard:</strong> Converted a spare Android phone into a local, cloud-free driveway camera with a static IP, paired with a custom dark-mode HTML/CSS/JavaScript dashboard for live viewing, snapshots, and remote camera controls.</li>
-            <li><strong>Arduino Robot Car:</strong> Programmed a robot car at work and demonstrated it to students at Robotica Kids to explain how hardware and software interact.</li>
+            <li><strong>Arduino Robot Car:</strong> Built and programmed an Arduino robot car and demonstrated it to students at Robotica Kids to explain how hardware and software interact.</li>
             <li><strong>Cosmic Particle Typist:</strong> A children's typing game built in Python with Tkinter, featuring an animated starfield, particle effects, a combo streak system, and random fonts, developed using AI-assisted development tools (Visual Studio AI, Replit) with feature testing and a written project report.</li>
             <li><strong>Kat Kombat (in development):</strong> A side-view two-character fighting game built in Scratch. Direction-aware punch animations, a full walking state machine, and distance-based hit detection are working; enemy behaviour is still to be built.</li>
-            <li><strong>Windsor-Forest Systems &amp; Web:</strong> A five-page recruitment website built to a client brief, including a homepage carousel, trainee profiles, a job specifications page, a courses page, and an application form with client-side validation.</li>
-            <li><strong>Mibiyasa:</strong> A multi-page website built as a favour for a friend at a different school, for their own group project: a fictional finance and economics training provider, built to their content and brand rather than my own brief.</li>
+            <li><strong>Windsor-Forest Systems &amp; Web:</strong> A six-page recruitment website built to a client brief, including a homepage carousel, trainee profiles, a job specifications page, a courses page, and an application form with client-side validation.</li>
+            <li><strong>Mibiyusa:</strong> A multi-page website built as a favour for a friend at a different school, for their own group project: a fictional finance and economics training provider, built to their content and brand rather than my own brief.</li>
             <li><strong>Social Media for Business (BTEC Unit 3 coursework):</strong> A social media strategy, platform selection, and mock content for a fictional PC-building company, reviewed and optimised against measurable success criteria.</li>
           </ul>
 
@@ -3649,11 +3608,13 @@
         navToggle.addEventListener("click", function () {
           var open = navRight.classList.toggle("open");
           navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+          navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
         });
         navRight.querySelectorAll(".nav-links a").forEach(function (l) {
           l.addEventListener("click", function () {
             navRight.classList.remove("open");
             navToggle.setAttribute("aria-expanded", "false");
+            navToggle.setAttribute("aria-label", "Open menu");
           });
         });
 
@@ -3689,12 +3650,14 @@
         function openCv(dialogTrigger) {
           cvReturnFocus = dialogTrigger;
           cvDialog.classList.add("open");
+          document.body.classList.add("modal-open");
           cvDialog.setAttribute("aria-hidden", "false");
           cvDialog.querySelector(".cv-sheet").scrollTop = 0;
           cvClose.focus();
         }
         function closeCv() {
           cvDialog.classList.remove("open");
+          document.body.classList.remove("modal-open");
           cvDialog.setAttribute("aria-hidden", "true");
           if (cvReturnFocus) {
             cvReturnFocus.focus();
@@ -3715,8 +3678,16 @@
           if (e.key === "Escape") {
             closeCv();
           } else if (e.key === "Tab") {
-            e.preventDefault();
-            cvClose.focus();
+            var f = cvDialog.querySelectorAll("button, a[href]");
+            var first = f[0];
+            var last = f[f.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+              e.preventDefault();
+              last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+              e.preventDefault();
+              first.focus();
+            }
           }
         });
 
@@ -3864,6 +3835,13 @@
           });
         });
 
+        document.querySelectorAll(".project-tile").forEach(function (tile) {
+          tile.addEventListener("click", function () {
+            var allChip = document.querySelector('.filter-chip[data-filter="all"]');
+            if (allChip && !allChip.classList.contains("active")) allChip.click();
+          });
+        });
+
         /* ---- lightbox for evidence images ---- */
         var lb = document.createElement("div");
         lb.className = "lightbox";
@@ -3880,6 +3858,7 @@
         var lbReturnFocus = null;
         function closeLightbox() {
           lb.classList.remove("open");
+          document.body.classList.remove("modal-open");
           lb.setAttribute("aria-hidden", "true");
           if (lbReturnFocus) {
             lbReturnFocus.focus();
@@ -3914,6 +3893,7 @@
             var cap = card ? card.querySelector(".evidence-caption") : null;
             lbCap.textContent = cap ? cap.textContent : img.alt || "";
             lb.classList.add("open");
+            document.body.classList.add("modal-open");
             lb.removeAttribute("aria-hidden");
             lbClose.focus();
           }
@@ -3930,6 +3910,7 @@
         function closeNav() {
           navRight.classList.remove("open");
           navToggle.setAttribute("aria-expanded", "false");
+          navToggle.setAttribute("aria-label", "Open menu");
         }
         document.addEventListener("keydown", function (e) {
           if (e.key === "Escape" && navRight.classList.contains("open")) {
